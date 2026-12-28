@@ -1,0 +1,10 @@
+# Private: real login data and reports made from it
+data/
+reports/
+
+# Any other exported logins, except the made-up sample
+*.csv
+!sample-data/sample-logins.csv
+
+# Files Python makes by itself
+__pycache__/
